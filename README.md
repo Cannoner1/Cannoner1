@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-<img align="top" src="https://github-readme-stats.vercel.app/api?username=Cannoner1" />
+<img align="top" src="https://github-stats-extended.vercel.app/api?username=Cannoner1" />
 
 # Cannoner1
 
